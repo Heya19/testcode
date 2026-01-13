@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-13 11:32:36 by Eclipse SUMO GUI Version 1.21.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="D:\Documents\Edipse\Sumo\files\SXL_Wuhan_Test\osm.net.xml.gz"/>
+        <route-files value="D:\Documents\Edipse\Sumo\files\SXL_Wuhan_Test\osm_pt.rou.xml,D:\Documents\Edipse\Sumo\files\SXL_Wuhan_Test\evacuation_shortest.rou.xml"/>
+        <additional-files value="D:\Documents\Edipse\Sumo\files\SXL_Wuhan_Test\osm.poly.xml.gz,D:\Documents\Edipse\Sumo\files\SXL_Wuhan_Test\osm_stops.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="D:\Documents\Edipse\Sumo\files\SXL_Wuhan_Test\summary_balanced.xml"/>
+        <tripinfo-output value="D:\Documents\Edipse\Sumo\files\SXL_Wuhan_Test\tripinfo_balanced.xml"/>
+        <statistic-output value="D:\Documents\Edipse\Sumo\files\SXL_Wuhan_Test\stats_balanced.xml"/>
+    </output>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <time-to-teleport value="300"/>
+        <tls.actuated.jam-threshold value="30"/>
+    </processing>
+
+    <report>
+        <verbose value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <gui_only>
+        <gui-settings-file value="D:\Documents\Edipse\Sumo\files\SXL_Wuhan_Test\osm.view.xml"/>
+    </gui_only>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="-452536.16" clockEnd="-452472.95" clockDuration="63.21" traciDuration="17.32" realTimeFactor="126.33" vehicleUpdatesPerSecond="20536.32" personUpdatesPerSecond="0.00" begin="0.00" end="7986.00" duration="7986.00"/>
+    <vehicles loaded="776" inserted="776" running="0" waiting="0"/>
+    <teleports total="218" jam="42" yield="118" wrongLane="58"/>
+    <safety collisions="0" emergencyStops="0" emergencyBraking="0"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="776" routeLength="1249.36" speed="2.47" duration="1672.88" waitingTime="1453.61" timeLoss="1555.15" departDelay="1079.48" departDelayWaiting="-1.00" totalTravelTime="1298156.00" totalDepartDelay="837678.44"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>
